@@ -39,6 +39,7 @@ A collection of blogs, websites, twitter accounts and other accessibility resour
 
 ## Cognitive Accessibility
 - [Rekommendationer för kognitiv tillgänglighet på webben - Begripsam (Swedish)](https://www.begripsam.se/download/18.2bf43226182e90df75267418/1664366981647/Rekommendationer%20fo%CC%88r%20kognitiv%20tillga%CC%88nglighet_220928.pdf)  
+- [Masked But Aware Crisis Mode](https://www.maskedbutaware.nl/en/tools/crisis-mode) - Low-stimulation communication support for sensory overload, with reduced-motion behaviour and no account requirement.  
 
 ## Color and Color Contrast
 - [Accessible color palette generator - Venngage](https://venngage.com/tools/accessible-color-palette-generator)
@@ -310,5 +311,4 @@ A collection of blogs, websites, twitter accounts and other accessibility resour
 - [ Website Accessibility Checklist](https://youtu.be/68h6bq1aYZo)
 - [2 Easiest Ways To Improve Your Site’s Accessibility](https://youtu.be/A4OftTlVldo)
 - [Fix Accessibility Issues](https://youtu.be/3Ixc4mxkFRc)
-
 
